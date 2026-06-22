@@ -1,0 +1,343 @@
+body {
+    padding: 20px;
+    background-color: #0b0708;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+body, * {
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.4em;
+    box-sizing: border-box;
+}
+
+.containerPage {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mainTitle {
+    color: #ff523b;
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0 auto 35px auto;
+    text-align: center;
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    letter-spacing: 2px;
+    width: fit-content; 
+    border-right: 4px solid #ff3b30; 
+    padding-right: 0px; 
+    max-width: 0;
+    animation: typing 65s steps(32) infinite, blink 0.5s step-end infinite alternate;
+}
+
+.mainTitle .brandName {
+    color: #ff523b;
+    font-size: 44px;
+    font-weight: bold;
+}
+
+@keyframes typing {
+    0% { max-width: 0; }
+    4% { max-width: 100%; }
+    94% { max-width: 100%; }
+    98% { max-width: 0; }
+    100% { max-width: 0; }
+}
+
+@keyframes blink {
+    from, to { border-color: transparent }
+    50% { border-color: #ff3b30; } 
+}
+
+.deobfuscateWrapper {
+    width: 100%;
+    padding: 30px;
+    background-color: #161112;
+    border-radius: 12px;
+    border: 1px solid #ff3b30;
+    box-shadow: 0 0 25px rgba(255, 59, 48, 0.25), 0 0 10px rgba(255, 59, 48, 0.15); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+p {
+    color: #a0a0a0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    height: 200px;
+    margin: 0 auto 1.5em auto;
+    background-color: #0b0708;
+    color: #00ff00;
+    border: 1px solid #333;
+    border-radius: 6px;
+    padding: 12px;
+    resize: vertical;
+    text-align: left;
+}
+
+textarea::placeholder {
+    color: rgba(0, 255, 0, 0.25);
+    font-style: italic;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #ff3b30;
+    box-shadow: 0 0 8px rgba(255, 59, 48, 0.3);
+}
+
+@keyframes neonPulse {
+    0% {
+        box-shadow: 0 0 5px rgba(255, 59, 48, 0.5), 0 0 10px rgba(255, 59, 48, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 59, 48, 0.8), 0 0 30px rgba(255, 59, 48, 0.6);
+        background-color: #ff453a;
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(255, 59, 48, 0.5), 0 0 10px rgba(255, 59, 48, 0.3);
+    }
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    padding: 12px 35px;
+    background-color: #ff3b30;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    animation: neonPulse 2s infinite ease-in-out; 
+}
+
+button:hover {
+    background-color: #ff453a;
+    transform: scale(1.02);
+}
+
+h3 {
+    color: #ff523b;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.deobfuscateOutput {
+    width: 100%;
+    max-width: 600px;
+    margin: 15px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.deobfuscateOutput div {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 5px;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    border-radius: 6px;
+    text-align: left;
+}
+
+.eval, .Function, .setTimeout, .setInterval {
+    color: #00ff00;
+    background-color: rgba(0, 255, 0, 0.05);
+    border: 1px solid #00ff00;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.1);
+}
+
+.Failed {
+    color: #ff3b30;
+    background-color: rgba(255, 59, 48, 0.05);
+    border: 1px solid #ff3b30;
+    box-shadow: 0 0 10px rgba(255, 59, 48, 0.15);
+}
+
+.footerCredits {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #888;
+    text-align: center;
+    width: 100%;
+}
+
+.supportLinkWrapper {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #888;
+    text-align: center;
+    width: 100%;
+    line-height: 1.6em;
+}
+
+.supportLinkWrapper a {
+    color: #ff523b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.supportLinkWrapper a:hover {
+    color: #ff3b30;
+    text-decoration: underline;
+}
+
+/* Drag & Drop Styles */
+.dragDropZone {
+    width: 100%;
+    max-width: 600px;
+    margin: -0.8em auto 1.2em auto;
+    padding: 10px 15px;
+    background-color: #0b0708;
+    border: 1px dashed #333;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.dragDropZone:hover {
+    border-color: #ff3b30;
+    background-color: rgba(255, 59, 48, 0.05);
+    box-shadow: 0 0 10px rgba(255, 59, 48, 0.1);
+}
+
+.dragDropZone svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: #ff523b;
+    stroke-width: 2;
+    margin-bottom: 0;
+    transition: transform 0.3s ease;
+}
+
+.dragDropZone:hover svg {
+    transform: translateY(-2px);
+}
+
+.dragDropZone .dragDropText {
+    font-size: 13px;
+    color: #a0a0a0;
+}
+
+.dragOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(11, 7, 8, 0.85);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.dragOverlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.dragOverlayContent {
+    width: 90%;
+    max-width: 500px;
+    padding: 40px;
+    border: 2px dashed #ff3b30;
+    border-radius: 16px;
+    background-color: rgba(22, 17, 18, 0.9);
+    text-align: center;
+    box-shadow: 0 0 40px rgba(255, 59, 48, 0.4);
+    pointer-events: none;
+    transform: scale(0.9);
+    transition: transform 0.3s ease;
+}
+
+.dragOverlay.active .dragOverlayContent {
+    transform: scale(1);
+}
+
+.dragOverlayIcon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    animation: bounce 1.5s infinite;
+}
+
+.dragOverlayIcon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #ff3b30;
+    stroke-width: 2;
+    filter: drop-shadow(0 0 10px rgba(255, 59, 48, 0.6));
+}
+
+.dragOverlayText h2 {
+    color: #ff523b;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(255, 82, 59, 0.4);
+}
+
+.dragOverlayText p {
+    color: #a0a0a0;
+    font-size: 14px;
+    margin: 0;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
